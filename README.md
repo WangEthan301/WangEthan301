@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Ethan</h1>
-<h3 align="center">I'm a high schooler at The Woodlands Secondary School focusing on computer science and software engineering. My experience is mainly in robotics software and competitive programming, and I am currently learning web development and data science with a focus on quantitative finance.</h3>
+<p>I'm a high schooler at The Woodlands Secondary School focusing on computer science and software engineering. My experience is mainly in robotics software and competitive programming, and I am currently learning web development and data science with a focus on quantitative finance.</p>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
