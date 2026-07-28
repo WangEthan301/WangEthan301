@@ -14,6 +14,4 @@ I'm a high school student at The Woodlands Secondary School focusing on computer
 
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=wangethan301&theme=default&hide_border=true&include_all_commits=false&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=wangethan301&theme=default&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=wangethan301&theme=default&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
+![](https://streak-stats.demolab.com/?user=wangethan301&theme=default&hide_border=true)
