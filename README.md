@@ -1,4 +1,4 @@
-<h1 text-align="center">Hi :wave: I'm Ethan</h1>
+<h1 align="center">Hi :wave: I'm Ethan</h1>
 
 # 💫 About Me:
 I'm a high school student at The Woodlands Secondary School focusing on computer science and software engineering. I enjoy solving problems through software and building projects that create real-world impact. My experience is primarily in Robotics Software, and I am currently expanding my skills in Full-Stack Web Development and Data Science through self-directed learning.
